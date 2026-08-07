@@ -1,0 +1,12 @@
+[Unit]
+Description=RhinoPi X1 quiet bang-bang fan control
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/x1-fanctl.sh
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
